@@ -1,0 +1,34 @@
+# Virtual environment
+.venv/
+venv/
+
+# Environment variables
+.env
+
+# DuckDB database files
+data/*.duckdb
+data/*.duckdb.wal
+data/*.duckdb.tmp
+
+# Logs
+logs/
+*.log
+
+# Python caches & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
